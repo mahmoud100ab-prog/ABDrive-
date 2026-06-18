@@ -1,0 +1,15 @@
+{
+  "name": "ABDrive",
+  "short_name": "ABDrive",
+  "start_url": "/index.html",
+  "display": "standalone",
+  "background_color": "#ffffff",
+  "theme_color": "#4285f4",
+  "icons": [
+    {
+      "src": "https://i.postimg.cc/rFfB75SF/folderbluegoogledrive-92996.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    }
+  ]
+}
